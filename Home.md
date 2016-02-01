@@ -31,12 +31,17 @@ In february, we will freeze the concept illustration and the paper wireframes fo
 Independent contributors from across the world and codecamp participants will work towards launch of this application. 
 
 Post launch, we will need 
-* funds to cover the costs of operations and growth
-* leaders to gather right people in their network and locality
+* funds to cover the costs of operations and growth of Lifemaker. Also to distribute initial set of woods to each member on joining.
+* leaders to gather _right people_ in their network and locality, to join LifeMaker. 
 * leaders to start taking initiatives with help from the network in their locality and globally.
+* sustain the network, its members and their projects by buying woods and saying thanks on seeing an act of good being done!
 
-### How to share your feedback, contribute or get in touch. 
-* [Create issues](https://github.com/Mindgreppers/lifemaker/issues/new) . Attach to it any files, images or documents. Best way to start an open discussion.
+### We need your contribution!
+* [Create issues](https://github.com/Mindgreppers/lifemaker/issues/new) as means to collaborate. Attach to it any files, images or documents. Best way to start an open discussion, report a bug or get in touch.
 * Send a Smoke Signal through the [Android application in alpha mode](https://play.google.com/store/apps/details?id=com.lifemaker)
 * Mail us talk.to.us at mindgrep dot com
 * If you make a contribution to the repository, you can send us a pull request
+
+### Current issues
+
+We operate through our github repository. All the currently identified issues, proposed features, tasks and discussions are supposed to happen on our issues section. 
