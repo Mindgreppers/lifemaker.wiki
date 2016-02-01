@@ -44,4 +44,4 @@ Post launch, we will need
 
 ### Current issues
 
-We operate through our github repository. All the currently identified issues, proposed features, tasks and discussions are supposed to happen on our issues section. 
+We operate through our github repository. All the currently identified issues, proposed features, tasks and discussions are supposed to happen on our [issues section](https://github.com/Mindgreppers/lifemaker/issues). 
