@@ -32,7 +32,8 @@ Independent contributors from across the world and codecamp participants will wo
 
 Post launch, we will need 
 * funds to cover the costs of operations and growth
-* leaders to gather right people in the localities
+* leaders to gather right people in their network and locality
+* leaders to start taking initiatives with help from the network in their locality and globally.
 
 ### How to share your feedback, contribute or get in touch. 
 * [Create issues](https://github.com/Mindgreppers/lifemaker/issues/new) . Attach to it any files, images or documents. Best way to start an open discussion.
