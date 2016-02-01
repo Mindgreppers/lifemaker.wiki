@@ -1,4 +1,4 @@
-#Awakening and action for growth
+#Awakening and action for _growth_
 
 _LifeMaker is a platform for those who feel the need for higher awareness and growth in their lives and  environment._
 
