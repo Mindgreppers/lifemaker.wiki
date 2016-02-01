@@ -14,7 +14,7 @@ The Android application is on the Play Store. It is made using socket.io/react-n
 [[https://github.com/Mindgreppers/lifemaker/blob/master/concept-layout/Life_maker-01.jpg]]
 
 Still being developed. Do share your thoughts on what's missing, unclear or unfit. 
-Here is the Illustrator format file for you to make edits, if you wish. 
+[Here](https://github.com/Mindgreppers/lifemaker/blob/master/concept-layout/Life_maker.ai) is the Illustrator format file for you to make edits, if you wish. 
 
 ### How to share your feedback, give an idea, contribute code/illustration or get in touch. 
 * [Create issues](https://github.com/Mindgreppers/lifemaker/issues/new) . Attach to it any files, images or documents. Best way to start an open discussion.
