@@ -10,3 +10,8 @@ These are the kind of question LikeMaker is trying to resolve - _through practic
 
 The Android application is on the Play Store. It is made using socket.io/react-native-android/elasticsearch/nodejs. It is partially implemented and has bugs. We are currently freezing on the feature set for main release due in HimachalCodeCamp, 2016 and inviting contributors. We invite you to download and test it today itself, communicate using the app. 
 
+## Concept layout
+Still being developed. Do share your thoughts on what's missing, unclear or unfit. 
+[[https://github.com/Mindgreppers/lifemaker/blob/master/concept-layout/Life_maker-01.jpg]]
+
+
