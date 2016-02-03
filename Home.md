@@ -1,6 +1,6 @@
 #Awakening and action for _growth_
 
-_LifeMaker is a platform for those who feel the need for higher awareness and growth in their lives and  environment._
+_For those who feel the urge for higher awareness and growth in their lives and environment, LifeMaker is an opportunity to come together as One and make it happen._
 
 ## Illustration of collectively evolving concept
 [[https://github.com/Mindgreppers/lifemaker/blob/master/concept-layout/Life_maker-01.jpg]]
