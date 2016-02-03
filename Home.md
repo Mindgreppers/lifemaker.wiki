@@ -19,7 +19,7 @@ Do share your thoughts on what can be added or is unclear.
 ## Why LifeMaker?
 Human race, the most intellectual species in known universe, is riding a tiger. Going by the current trend, we may face extermination much sooner than one may imagine. No matter how 'developed' or 'peaceful' a nation is, its citizens are still facing misery in different forms, in different aspects of individual and collective  life. We are far far away from reaching the Zenith of the possibilities and joy of being Human. There is so much yet to be discovered. Our existence can be so much more aware, nurturing, joyful and beautiful.
 
-People all across the world are on path of awareness and/or being useful to the world. How can we, our learning and our efforts get connected so that we all win? How can we sustain our heroes and heroic deeds? How can the Truth and righteousness triumph ignorance, ego and division? How can we be established deeper in a symbiotic relationship of growth with our environment? How can we together step out of darkness and misery, to experience light and joy?
+People all across the world are on path of awareness and/or being useful to the world. How can we, our learning and our efforts get connected so that we all win? How can we sustain our heroes and heroic deeds? How can the Truth and righteousness triumph ignorance, ego and division? How can we be established deeper in a symbiotic relationship of growth with our environment? How can we together step out of darkness of ignorance, to experience the joy of light?
 
 These are the kind of question LikeMaker is trying to resolve - _through practical action_. It is a **completely community owned, open source and self-sustaining platform** built by us to help us make most out of human life.
 
