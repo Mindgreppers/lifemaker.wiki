@@ -36,11 +36,11 @@ Post launch, we will need
 * leaders to start taking initiatives with help from the network in their locality and globally.
 * sustain the network, its members and their projects by buying woods and saying thanks on seeing an act of good being done!
 
-### We need your contribution!
-* [Create issues](https://github.com/Mindgreppers/lifemaker/issues/new) as means to collaborate. Attach to it any files, images or documents. Best way to start an open discussion, report a bug or get in touch.
+### How can I join?
+* [Create issues](https://github.com/Mindgreppers/lifemaker/issues/new) as means to connect, discuss and collaborate. Attach to it any files, images or documents. Best way to start an open discussion, report a bug or get in touch.
 * Send a Smoke Signal through the [Android application in alpha mode](https://play.google.com/store/apps/details?id=com.lifemaker)
 * Mail us talk.to.us at mindgrep dot com
-* If you make a contribution to the repository, you can send us a pull request
+* Send us a pull request
 
 ### Current issues
 
