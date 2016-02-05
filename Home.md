@@ -21,7 +21,7 @@ Human race, the most intellectual species in known universe, is riding a tiger. 
 
 People all across the world are on path of awareness and/or being useful to the world. How can we, our learning and our efforts get connected so that Earth wins, every _One_ wins? How can we sustain our heroes and heroic deeds? How can the Truth and righteousness triumph ignorance, ego and division? How can we be established deeper in a symbiotic relationship of growth with our environment? How can we together step out of darkness of ignorance, to experience the joy of light?
 
-These are the kind of question LikeMaker is trying to resolve - _through practical action_. It is a **completely community owned, open source and self-sustaining platform** built by us to help us make most out of human life.
+These are the kind of question LikeMaker is trying to address - _through practical action aided by technology_. It is a **completely community owned, open source and self-sustaining platform** built by us to help us make most out of human life.
 
 ## Status of the application
 The Android application is on the Play Store. It is made using socket.io/react-native-android/elasticsearch/nodejs. It is partially implemented and has bugs. We are currently freezing on the feature set for main release due in HimachalCodeCamp, 2016 and inviting contributors. We invite you to download and test it today itself, communicate using the app. 
