@@ -11,13 +11,7 @@ _For those who feel the urge for higher awareness and growth in their selves and
 
 This illustration is being developed by taking insights from multiple collaborators. Thanks Kanika, Gaurang! 
 
-Some aspects which are currently being evolved are.
-* individual and projects' sustainability through woods. The woods you own on the platform can be used to sustain your basic needs for living and the projects or people you wish to empower.  
-* measuring impact of life - the happiness generated around you? - _Karma and history_
-* 'Maybe you should know this' kind of smoke signal. To share with the world something useful, it should know.
-* 'We should meet and do this activity' kind of signal where locals of an area meet up to do something interesting and useful together
-
-In February we are evolving the picture for the application release during codecamp. If you feel a resonance with the idea, you are invited to help give it a physical shape in february, where we hash out the idea further. Whatever thought, feedback or idea you have in mind, feel free to [shoot it](https://github.com/Mindgreppers/lifemaker/issues/new). You can see what else is up, and follow discussions/progress, on our [issues page](https://github.com/Mindgreppers/lifemaker/issues).
+If you feel a resonance with the idea, you are invited to help take it further. Whatever thought, feedback or idea you have in mind, feel free to [shoot it](https://github.com/Mindgreppers/lifemaker/issues/new). You can see what else is up, and follow discussions/progress, on our [issues page](https://github.com/Mindgreppers/lifemaker/issues).
 
 [Here](https://github.com/Mindgreppers/lifemaker/blob/master/concept-layout/Life_maker.ai) is the Illustrator format file for you to make edits, if you wish to make visual edits and share your inspiration. 
 
