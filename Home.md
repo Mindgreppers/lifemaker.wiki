@@ -2,6 +2,9 @@
 
 _For those who feel the urge for higher awareness and growth in their selves and environment, LifeMaker is an opportunity to come together as One and make it happen._
 
+[Latest proposed feature set](https://github.com/Mindgreppers/lifemaker/issues/66) To be discussed and frozen on weekly calls in March. Time and schedule for weekly calls to be announced here soon.
+
+
 ## Illustration of collectively evolving concept
 [[https://github.com/Mindgreppers/lifemaker/blob/master/concept-layout/Life_maker-01.jpg]]
 [Download the image](https://github.com/Mindgreppers/lifemaker/blob/master/concept-layout/Life_maker-01.jpg) for a better view.
