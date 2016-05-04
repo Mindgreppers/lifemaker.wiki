@@ -10,8 +10,8 @@ Lifemaker - 03/05/2016
 7.      Color theme throughout (Design)
 
 ## This Weeks target -
-1) Working to Create smoke signal flow. (Abhishek)
-2) Drop down for the quadrant with Adding new "type" field in the smoke signal. (Mukul & Jashan)
-3) Implementing "Budha" icon for Thanks & No-Thanks! (Mukul & Divya)
-4) Add label for smoke signal. (Shan & Jashan)
-5) Finalizing Designs by this week. (Shan)
+1. Working to Create smoke signal flow. (Abhishek)
+2. Drop down for the quadrant with Adding new "type" field in the smoke signal. (Mukul & Jashan)
+3. Implementing "Budha" icon for Thanks & No-Thanks! (Mukul & Divya)
+4. Add label for smoke signal. (Shan & Jashan)
+5. Finalizing Designs by this week. (Shan)
