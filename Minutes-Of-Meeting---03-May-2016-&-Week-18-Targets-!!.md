@@ -9,7 +9,7 @@ Lifemaker - 03/05/2016
 6.      Styling of user profile page (Design)
 7.      Color theme throughout (Design)
 
-This Weeks target -
+## This Weeks target -
 1) Working to Create smoke signal flow. (Abhishek)
 2) Drop down for the quadrant with Adding new "type" field in the smoke signal. (Mukul & Jashan)
 3) Implementing "Budha" icon for Thanks & No-Thanks! (Mukul & Divya)
