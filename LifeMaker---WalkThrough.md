@@ -50,19 +50,19 @@ Once we free our conscience from the fear and ignorance that hold it prisoner in
 At LifeMaker we are aware that changing the world for good begins with changing ourselves. We developed a tool that aims to achieve just that.
 Leading by example, we intend to spread good cultural values both in our local communities and on the World Wide Web.
 
-   ###  Compassion
+### Compassion
 
 We are one big family, and every member should feel home and welcome. By helping who’s in need, by offering them our free love and support, we are going to feel happy, empowered and surrounded by a karma of gratitude.
 
-  ###   OpenMind
+### OpenMind
 
 We advocate the mindful consideration of all perspectives and a humble respect for every difference in belief. Humility is the  cornerstone for a peaceful coexistence, and openness is the gateway to new, exciting possibilities.
 
-  ###   Integrity
+### Integrity
 
 We uphold integrity, and reject hypocrisy. Honesty and truthfulness are the best policy to create the trustworthy environment we want to be part of. Our network promotes only meaningful human interaction, and trolling won’t be permitted.
 
-  ###   NonViolence
+### NonViolence
 
 We believe Life is one, and living beings are so deeply interconnected that by harming anyone of them we irreversibly harm the whole. That’s why we endorse and practice nonviolence in our everyday lives, from thought, through speech, to action.
 
@@ -80,9 +80,9 @@ Instant transactions, interest and tax-free. Just click the GiftWood button to d
 
 ![](https://docs.google.com/drawings/d/1dSwvWJhnux-DZ6F7kba4cmUzx_NPo9HPXp9IQoMD-HM/pub?w=729&h=684)
 
-    At LifeMaker, we interact with each other by creating SmokeSignals, one of the oldest forms of long-distance communication. You can issue a SmokeSignal to share some information, ask/offer help, or gather people for an event.
+At LifeMaker, we interact with each other by creating SmokeSignals, one of the oldest forms of long-distance communication. You can issue a SmokeSignal to share some information, ask/offer help, or gather people for an event.
 
-    Each SmokeSignal takes 10 HolyWoods to ignite and the issuer may choose its expiry date, from one hour to eternity.
+Each SmokeSignal takes 10 HolyWoods to ignite and the issuer may choose its expiry date, from one hour to eternity.
 
 ## 7. KarmaFeed
 
