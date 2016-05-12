@@ -47,6 +47,7 @@ Once we free our conscience from the fear and ignorance that hold it prisoner in
 ## 4. WorldEthos
 
 ![](https://docs.google.com/drawings/d/1x2a1EY9dTWEbDjmql_5omkH2o0BK48eT5FchOisiZaE/pub?w=1440&h=1080)
+
 At LifeMaker we are aware that changing the world for good begins with changing ourselves. We developed a tool that aims to achieve just that.
 Leading by example, we intend to spread good cultural values both in our local communities and on the World Wide Web.
 
