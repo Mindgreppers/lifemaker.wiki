@@ -1,5 +1,7 @@
 #Nurturing the tree of life
 
+[Android app](https://play.google.com/store/apps/details?id=com.lifemaker)
+
 LifeMaker is a social network for bringing deeper happiness and meaning in our lives.
 
 Our tribe communicates and coordinates using SmokeSignals. We expand our limits beyond individuality to include the surrounding environment, community and entire Earth in our sphere of love and care. We ask for help, offer help, share information and organize meetups and rituals. We gain or lose Karma based on feedback on our deeds by other members in the network.
@@ -8,7 +10,7 @@ When thanking someone, we gift a log of HolyWood to that person. This also incre
 
 LifeMaker is completely non-commercial, open source, community managed project.
 
-We are currently in the phase of doing a pilot for ongoing HH16 (hillhacks.in)
+We are currently in the phase of doing a pilot for ongoing [HH16](hillhacks.in)
 
 If this idea fills you with hope and makes you smile, you must join and help take it further. You can be a developer, designer, hacktivist, artist, man, woman, robot or inorganic being. All can be part of this network as long as we are honest, open minded, compassionate and careful. You can see what else is up, and follow discussions/progress, on our [issues page](https://github.com/Mindgreppers/lifemaker/issues).
 
