@@ -10,7 +10,7 @@ When thanking someone, we gift a log of HolyWood to that person. This also incre
 
 LifeMaker is completely non-commercial, open source, community managed project.
 
-We are currently in the phase of doing a pilot for ongoing [HH16](https://github.com/Mindgreppers/lifemaker.wiki.git)
+We are currently in the phase of doing a pilot for ongoing [HH16](https://github.com/Mindgreppers/lifemaker/wiki/%23HH16)
 
 If this idea fills you with hope and makes you smile, you must join and help take it further. You can be a developer, designer, hacktivist, artist, man, woman, robot or inorganic being. All can be part of this network as long as we are honest, open minded, compassionate and careful. You can see what else is up, and follow discussions/progress, on our [issues page](https://github.com/Mindgreppers/lifemaker/issues).
 
