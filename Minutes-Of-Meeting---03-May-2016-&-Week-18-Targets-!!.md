@@ -4,7 +4,7 @@ mastersilv3r,mayank, fedenico
 * Self evaluation 
 * * _ well being_ (emotional, physical), _relationships_, _productivity_, _learning_
 * * Platform will give useful insights and bigger picture
-* Communication and collaboration - Smoke Signals
+* Discovery and collaboration - Smoke Signals
 * Karma score
 * * Based on response to Smoke Signals and discussions therein
 * * How about including feedback from those who know us in person?
