@@ -8,7 +8,7 @@ _"An app to become the change we want to see in this world."_
 
 Let go of your facebook mask and embrace a life-changing journey of self-discovery, and co-creation of the new World.
 
-**Be a LifeMaker! Create your [Avatar](https://github.com/Mindgreppers/lifemaker/wiki/@man)today and join our vibrant community in the [Ashram](https://github.com/Mindgreppers/lifemaker/wiki/%23RAM):**
+**Be a LifeMaker! Create your [Avatar](https://github.com/Mindgreppers/lifemaker/wiki/@man) today and join our vibrant community in the [Ashram](https://github.com/Mindgreppers/lifemaker/wiki/%23RAM):**
 
 
 ## Why LifeMaker?
