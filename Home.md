@@ -4,7 +4,7 @@
 
 LifeMaker is a social network for bringing deeper happiness and meaning in our lives. 
 
-_A tool to become the change we want to see in this World._
+_A platform to become the change we want to see in this World._
 
 Jump on this life-changing journey of self and world exploration: realize your true potential, love your community, and help the world become a better place.
 
