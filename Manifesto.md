@@ -1,0 +1,46 @@
+#LifeMaker
+
+[Android app](https://play.google.com/store/apps/details?id=com.lifemaker)
+
+LifeMaker is a social network for bringing deeper happiness and meaning in our lives. 
+
+_A tool to become the change we want to see in this World._
+
+Jump on this life-changing journey of self and world exploration: realize your true potential, love your community, and help the world become a better place.
+
+**Be a Lifemaker! Create your avatar today and join our vibrant community in the Ashram:**
+
+
+## Why LifeMaker?
+
+Human race, the most intellectual species in known universe, is riding a tiger. Going by the current trend, we may be on way out much sooner than one may imagine. No matter how 'developed' or 'peaceful' our nation may be, we still face sadness, disappointment, hatred, greed, _ignorance_ in different forms, in different aspects of our individual and collective life. We are far far away from reaching the Zenith of the possibilities and joy of being Human. There is so much yet to be discovered. Our existence can be so much more aware, nurturing, joyful and beautiful. We all know it and every **One** _feels_ it, in billions of different ways. We want to create a beautiful world for ourselves and for our children, and our hearts know it's possible. The LifeMaker project stems from these fundamental queries: 
+
+**> Who am I? What is the meaning of this life? How can I become a better human being?**
+
+People from all across the world are asking the same grand questions in different forms. We are finally getting our answers. What is the common Truth that is standing out in all those answers? How can we come together to not only to understand, but generate this awareness in our collective life - of the _true nature of one's Self_. 
+
+How can we evolve, and grow out of our bad habits? How can our daily efforts align themselves with this purpose? How can cooperation and responsibility overcome ignorance, ego and division? How can we re-establish an unbroken link with Nature and with Life? As humans, We must again learn to invoke the energy of growing things and to recognize, as our ancestors did, that one can take from the Earth and the atmosphere only so much as one puts back into them!
+
+**> To connect and synchronize the efforts of the alternative tribe of free people, intentional communities and organizations that aim to lead humanity's Transition to a new world,**
+ 
+this is the intention that drives the LifeMaker project. We are in alignment with the intent of the Earth for a positive transformation and a giant leap forward. Only if we shine together, we may enlighten the universal way for collective evolution!
+
+We currently live and work in the Himalayas @ [Infinity space](hackerspaces.org/wiki/infinity). LifeMaker is our gift to the World and will always be a **completely free, open source and self-sustaining platform**, built and maintained by all of us to help us realize our common dream.
+
+If you share our vision and resonate with our intention, join us and help take it further. You can be a developer, designer, hacktivist, artist, farmer & nomad, man & woman, young & old. Everyone can be part of this network as long as we are honest, open minded, compassionate and careful. LifeMaker will avoid the spotlights of the main public and take its time to expand organically by word of mouth in the first couple of years, in order to create a trusted, cohesive network of personal relationships also outside in the real world.
+
+
+### How can I join?
+* Come and meet us @ Infinity Space!
+* Become a coder for LifeMaker (React Native, JS).
+* Help us design the apps and website.
+* Give some insight on the concept.
+* Spread the word to your friends.
+* [Create issues](https://github.com/Mindgreppers/lifemaker/issues/new) as means to connect, discuss and collaborate. Attach to it any files, images or documents. Best way to start an open discussion, report a bug or get in touch.
+* Send a Smoke Signal through the [Android application in alpha mode](https://play.google.com/store/apps/details?id=com.lifemaker)
+* Email talk.to.us at mindgrep dot com
+* Send us a pull request
+
+### Current issues
+
+We operate through our github repository. All the currently identified issues, proposed features, tasks and discussions are supposed to happen on our [issues section](https://github.com/Mindgreppers/lifemaker/issues). 
