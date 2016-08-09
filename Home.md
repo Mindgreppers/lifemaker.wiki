@@ -2,18 +2,18 @@
 
 [Android app](https://play.google.com/store/apps/details?id=com.lifemaker)
 
-LifeMaker is a social network for bringing deeper happiness and meaning in our lives. 
+### LifeMaker is a different social network designed to bring meaningful happiness in everyone's lives.
 
-_A platform to become the change we want to see in this World._
+_"An app to become the change we want to see in this world."_
 
-Jump on this life-changing journey of self and world exploration: realize your true potential, love your community, and help the world become a better place.
+Let go of your facebook mask and embrace a life-changing journey of self-discovery, and co-creation of the new World.
 
-**Be a Lifemaker! Create your avatar today and join our vibrant community in the [Ashram](https://github.com/Mindgreppers/lifemaker/wiki/%23RAM):**
+**Be a LifeMaker! Create your [Avatar](https://github.com/Mindgreppers/lifemaker/wiki/@man)today and join our vibrant community in the [Ashram](https://github.com/Mindgreppers/lifemaker/wiki/%23RAM):**
 
 
 ## Why LifeMaker?
 
-Human race, the most intellectual species in known universe, is riding a tiger. Going by the current trend, we may be on way out much sooner than one may imagine. No matter how 'developed' or 'peaceful' our nation may be, we still face sadness, disappointment, hatred, greed, _ignorance_ in different forms, in different aspects of our individual and collective life. We are far far away from reaching the Zenith of the possibilities and joy of being Human. There is so much yet to be discovered. Our existence can be so much more aware, nurturing, joyful and beautiful. We all know it and every **One** _feels_ it, in billions of different ways. We want to create a beautiful world for ourselves and for our children, and our hearts know it's possible. The LifeMaker project stems from these fundamental queries: 
+Human race, the most intellectual species in known universe, is riding a tiger. Going by the current trend, we may be on way out much sooner than one may imagine. No matter how 'developed' or 'peaceful' our nation may be, we still face sadness, disappointment, hatred, greed, _ignorance_ in different forms, in different aspects of our individual and collective life. We are far far away from reaching the Zenith of the possibilities and joy of being Human. There is so much yet to be discovered. Our existence can be so much more aware, nurturing, joyful and beautiful. We all know it and every **One** _feels_ it, in billions of different ways. We want to make a beautiful world for ourselves and for our children, and our hearts know it's possible. The LifeMaker project stems from these fundamental queries: 
 
 **> Who am I? What is the meaning of this life? How can I become a better human being?**
 
