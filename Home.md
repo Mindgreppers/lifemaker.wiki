@@ -8,7 +8,7 @@ _A platform to become the change we want to see in this World._
 
 Jump on this life-changing journey of self and world exploration: realize your true potential, love your community, and help the world become a better place.
 
-**Be a Lifemaker! Create your avatar today and join our vibrant community in the Ashram:**
+**Be a Lifemaker! Create your avatar today and join our vibrant community in the [Ashram](https://github.com/Mindgreppers/lifemaker/wiki/%23RAM):**
 
 
 ## Why LifeMaker?
