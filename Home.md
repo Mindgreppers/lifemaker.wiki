@@ -1,5 +1,7 @@
 #LifeMaker
 
+![](https://docs.google.com/drawings/d/1WRZVQ2jGfa3r-1z5Ce8EK-sMk0bU2_tEUfSAJVA20MU/pub?w=1440&h=1080)
+
 [Android app](https://play.google.com/store/apps/details?id=com.lifemaker)
 
 LifeMaker is a social network for bringing deeper happiness and meaning in our lives.
