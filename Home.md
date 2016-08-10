@@ -27,19 +27,19 @@ this is the vision that drives the LifeMaker project. We all share the responsib
 
 The Development Team currently lives and works in the Himalayas @ [Infinity space](hackerspaces.org/wiki/infinity). LifeMaker is our gift to the World and will always be a **completely free, open source and self-sustaining platform**, built and maintained by all of us to help us realize our common dream.
 
-If you share our vision and resonate with our intention, join us and help take it further. You can be a developer, designer, hacktivist, artist, farmer and nomad, man and woman, young and old. Everyone can be part of this network as long as we are honest, open minded, compassionate and careful. LifeMaker will avoid the spotlights of the main public and take its time to expand organically by word of mouth in the first couple of years, in order to create a trusted, cohesive network of personal relationships also outside in the real world.
+If you share our vision and resonate with our intention, join us and help us take it further. You can be a developer, designer, hacktivist, artist, farmer and nomad, man and woman, young and old. Everyone can be part of this network as long as we are honest, open minded, compassionate and careful. LifeMaker will avoid the spotlights of the main public and take its time to expand organically by word of mouth in the first couple of years, in order to create a trusted, cohesive network of personal relationships both in the virtual and in the real world.
 
 
 ### How can I join?
 * Come and meet us @ Infinity Space!
 * Become a coder for LifeMaker (React Native, JS).
 * Help us design the apps and website.
-* Give some insight on the concept.
 * Spread the word to your friends.
+* Share your insights on the concept.
 * [Create issues](https://github.com/Mindgreppers/lifemaker/issues/new) as means to connect, discuss and collaborate. Attach to it any files, images or documents. Best way to start an open discussion, report a bug or get in touch.
 * Send a Smoke Signal through the [Android application in alpha mode](https://play.google.com/store/apps/details?id=com.lifemaker)
 * Email talk.to.us at mindgrep dot com
-* Send us a pull request
+* Send us a pull request.
 
 ### Current issues
 
