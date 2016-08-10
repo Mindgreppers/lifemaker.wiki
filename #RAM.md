@@ -22,9 +22,9 @@ We believe that given the right intention, each individual effort to express and
 
 **The path to Integral Knowledge sets you free. Practice Meditation, seek the Universal Truth and transcend the limitations of your individual mind. Tag for a philosophical, spiritual and scientific issues and practices.**
 
-### * **Dharma** is about loving and caring for our natural environment.
+### * **Dharma** is about loving and caring for our local community and environment.
 
-**As Human beings we have some responsibilities towards our environment. Everyone must make an effort to maintain the our planet clean and healthy. Tag if organizing a waste-collection marathon or helping out the local community.**
+**As Human beings we share some responsibilities towards the community and the natural environment. Everyone must make an effort to maintain our living spaces clean and healthy. Tag if organizing a waste-collection marathon or volunteering for social causes**
 
 
 
