@@ -17,4 +17,4 @@ It Features:
 ### 3.  Life Project -
 **Helps you plan, execute and track the evolution of your life projects.**
 
-https://docs.google.com/drawings/d/17CZaBJ_p13ktvA0K7eGBhYbSrZ3n1gKALL2j7VWRhmk/pub?w=480&h=319
+![](https://docs.google.com/drawings/d/17CZaBJ_p13ktvA0K7eGBhYbSrZ3n1gKALL2j7VWRhmk/pub?w=480&h=319)
