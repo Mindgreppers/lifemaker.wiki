@@ -4,11 +4,11 @@ We live in exceptional times.
 
 We are facing great dangers, and we have even greater opportunities.
 
-The world-system that brought us this far was based on the reckless exploitation of the weaker sections of society and of the natural environment. The myth of industrial civilization was that of an infinite growth in production thanks to an ever-increasing technological efficiency. With the sudden realization of the planetary limits looming as an insurmountable wall just ahead of us, we are left with no other chance but to alter our course as fast as possible.
+The world-system that brought us this far was based on the reckless exploitation of the weaker sections of society and of the natural environment. The myth of industrial civilization was that of an infinite growth in production thanks to an ever-increasing technological efficiency. With the sudden realization of the planetary limits - looming as an insurmountable wall just ahead of us - we are left with no other chance but to alter our course as fast as possible.
 
 ## State of the World
 
-Even science agrees these days that the world can be considered as one evolving macro-organism –  the biosphere – and that every living being is interconnected with all the others in an intricate web of symbiotic relationships.
+Even mainstream science agrees these days that the world can be considered as one evolving macro-organism –  the biosphere – and that every living being is interconnected with all the others in an intricate web of symbiotic relationships.
 
 Just as every other living being, the human micro-organism is a ‘dissipating structure’ – that is – an open thermodynamic system that exchanges energy with its environment: it absorbs free energy (nutrients and sunlight) and returns it degraded as waste (heat and entropy).
 
@@ -26,7 +26,9 @@ Business-as-usual is just not a viable option anymore. Our ecological footprint 
 
 Many scientists and statesmen have already gloomily concluded that our civilization’s reckless entropic drift is unstoppable, and a catastrophic end is certain. Most of us, on the other hand, usually prefer to avoid the problem, or hope in a miracle. But the question remains: is it really possible to alter course in time, and re-establish a sustainable pact between humanity and the biosphere?
 
-One thing is certain: ** the culture we inherited is not functional to life and doesn’t comply with the meaning of our existence on earth.**
+One thing is certain: 
+
+> **the culture we inherited is not functional to life and doesn’t comply with the meaning of our existence on earth.**
 
 ### As humans, we must recognize that we are life. 
 
@@ -44,19 +46,15 @@ From here, the ethical consequence is very suggestive: a true love for humanity 
 
 The idea of ‘Humanity’ implies of course all the generations that preceded us, and prepared the ground (consciously or not) as well as the spiritual and material contents of our lives: the cities we live in, the language we speak, the tools we use, the food we eat. We can be grateful to our Ancestors, since they left us a chance. But we must learn from their mistakes, because this is the only way to evolve.
 
-Life's time on earth should not be taken for granted, since it’s directly related to the energetic mass of our universe, and is going to end when this energy runs out.  Time is irreversible, because in its movement towards the future energy never finds itself in the same moment twice.
+Life's time on earth should not be taken for granted, since it’s directly related to the energetic mass of our universe, and is going to end when this energy runs out. Our actions shape our future, and Time is irreversible, since in its movement towards the future energy never finds itself in the same moment twice.
 
-The mistake of mechanistic approaches was to consider time as a reversible trend of effects that can be repeated once the same causes are acted out. But the life-system is so interconnected that each of its parts is a reflection of the whole, and by affecting any part we irreversibly affect the whole.
-
-> “If a flower dies, nothing will ever be the same.”
-
+> “If a flower dies, nothing will ever be the same.”e
 > “If I waste energy, I shorten the duration of Life.”
 
 Based on this assumptions, the new WorldEthos is one for which good is what enables the survival and  evolution of life, bad is what accelerates its demise.
 
 The old ethics made man the measure of all things.
-
-The new, raises Life in its wholeness as its ultimate measure.
+**The new, raises  Life in its wholeness as its ultimate measure.**
 
 **> “Love your species as yourself.”**
 
@@ -64,13 +62,13 @@ The new, raises Life in its wholeness as its ultimate measure.
 
 If we all agree on this, what is left is to understand how this ethos can be translated into practice:
 
-how can we become the change we want to see in this world?
+How can we become the change we want to see in this world?
 
 ## WorldEthos
 
 ![WE](https://docs.google.com/drawings/d/1x2a1EY9dTWEbDjmql_5omkH2o0BK48eT5FchOisiZaE/pub?w=960&h=720)
 
-At LifeMaker we are aware that changing the world for good begins with changing ourselves. We developed a tool that aims to achieve just that.
+At LifeMaker we are aware that changing the world for good begins with changing ourselves. We are developing a tool that aims to achieve just that.
  
 Leading by example, we intend to spread good cultural values both in our local communities and on the World Wide Web.
 
@@ -100,6 +98,6 @@ As described by Sri Aurobindo and his co-worker The Mother , an integral approac
 
 In today’s overpopulated, over-consuming world every action/inaction counts. What and where we buy, how we dispose of our waste, how much water we consume and the means of transport we choose have an impact that resonates through the whole planet. Carelessness is one of the plagues of mass-consumption societies, and can be overcome only by the conscious effort of everyone able to set the example.
 
-In the ancient Jain scriptures Himsa or violence is defined simply as "removal of life by careless activity of mind, body and speech". Thus an action in Jainism came to be regarded as truly violent only when accompanied by carelessness. Since life-forms are everywhere around us and it's impossible to avoid violence completely, the most important guidelines to practice Ahimsa (Non-violence) in our daily lives are good intention and ecological discernment.
+In the ancient Jain scriptures Himsa or violence is defined simply as "removal of life by careless activity of mind, body and speech". Thus an action in Jainism is regarded as truly violent only when accompanied by carelessness. Since life-forms are everywhere around us and it's impossible to avoid violence completely, the most important guidelines to practice Ahimsa (Non-violence) in our daily lives are good intention and ecological discernment.
 
-
+That's why every LifeMaker will record and share a Declaration of Intent during the sign up process, and may evaluate its behavior by keeping a LifeDiary.
