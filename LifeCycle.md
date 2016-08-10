@@ -2,9 +2,9 @@
 
 At LifeMaker, life is simple and fun:
 
-Basically, We run a gift economy with karmic feedback: the more you share relevant information and help the community, the more you’ll be rewarded in terms of KarmaFeeds. Positive Karma will in turn provide you with enhanced visibility throughout the network and make it easier to get help when you need it.
+Basically, we run a gift economy with karmic feedback: the more you share relevant information and help the community, the more you’ll be rewarded in terms of KarmaFeed. Positive Karma will in turn provide you with enhanced visibility throughout the network and make it easier to get help when you need it.
 
-In addition - to avoid unwanted karmic loops - we have introduced a Proof Of Work on every SmokeSignal and KarmaFeed operation. In other words, each signal you issue and every vote you give have a small operative cost quantified in terms of wood (to burn). This resource that fuels our network is called HolyWood, and is LifeMaker’s official currency.
+In addition - to avoid unwanted karmic loops - we have introduced a Proof-Of-Work on every SmokeSignal and KarmaFeed operation. In other words, each signal you issue and every vote you give have a small operative cost quantified in terms of wood (to burn). This resource that fuels our network is called HolyWood, and is LifeMaker’s official currency.
 
 HolyWood is the first digital currency based on a real asset: trees. The only way to get HolyWood is to plant a tree and upload a short video (TreeShoot) of you doing it.
 
@@ -24,9 +24,9 @@ All TreeShoots will be stored by the network’s database and will be accessible
 
 HolyWood is the blockchain currency that is 'mined' by uploading TreeShoots.
 
-Every avatar will start off with 100 HolyWoods stored in their WoodStock, the digital wallet where your credit will be stored safely and free of cost.
+Every avatar will start off with 100 HolyWoods stored in their WoodStock, your personal digital wallet where your credit is stored safely and free of cost.
 
-**All HolyWood transactions are 100% interest and tax-free, 100% decentralized, 100% secure and 100% environmentally friendly!** With HolyWood money is no more some devil’s shit.
+**All HolyWood transactions are 100% interest and tax-free, 100% decentralized, 100% secure and 100% environmentally friendly!** With HolyWood money is no more some _devil’s shit._
 
 ## 3.SmokeSignals
 
