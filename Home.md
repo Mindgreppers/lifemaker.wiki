@@ -21,7 +21,7 @@ People from all across the world are asking the same grand questions in differen
 
 How can we evolve, and grow out of our bad habits? How can our daily efforts align themselves with this purpose? How can cooperation and responsibility overcome ignorance, ego and division? How can we re-establish an unbroken link with Nature and with Life? As humans, We must again learn to invoke the energy of growing things and to recognize, as our ancestors did, that one can take from the Earth and the atmosphere only so much as one puts back into them!
 
-**> To connect and synchronize the efforts of the global tribe of free people, intentional communities and organizations that aim to lead humanity's transition to a world of peace and natural harmony,**
+**> To connect and synchronize the efforts of the global tribe of free people, intentional communities and organizations that aim to lead humanity's transition to a better world,**
  
 this is the vision that drives the LifeMaker project. We all share the responsibility for a positive transformation of human society and its impact on planet earth and we are ready to take this giant leap forward. Only if we shine together, we may enlighten the universal way for collective evolution!
 
