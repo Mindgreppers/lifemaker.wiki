@@ -1,6 +1,20 @@
 #LifeMaker
 
-[Android app](https://play.google.com/store/apps/details?id=com.lifemaker)
+1. [[MANIFESTO|Why LifeMaker?]]
+2. APP
+  * How to Play - [LifeCycle](https://github.com/Mindgreppers/lifemaker/wiki/LifeCycle)
+  * Profile Page - [@MAN](https://github.com/Mindgreppers/lifemaker/wiki/@MAN)
+  * Home Page - [@RAM](https://github.com/Mindgreppers/lifemaker/wiki/%23RAM)
+  * Download - [PlayStore](https://play.google.com/store/apps/details?id=com.lifemaker)
+3. COMMUNITY
+  * WE - [WorldEthos](https://github.com/Mindgreppers/lifemaker/wiki/WE)
+  * DoI - [Declaration of Intention](https://github.com/Mindgreppers/lifemaker/wiki/DoI)
+4. CORE TEAM
+  * [Who We Are](https://github.com/Mindgreppers/lifemaker/wiki/Who-we-are)
+  
+
+
+
 
 ### LifeMaker is a different social network designed to bring meaningful happiness in everyone's lives.
 
