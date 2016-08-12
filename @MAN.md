@@ -1,8 +1,8 @@
-# @man - Universal Self
+# @MAN - Universal Self
 
-![@man](https://docs.google.com/drawings/d/1KoDL3hfFnlEtXEZLdghW_nsKx-WfJa2qb5HrbQM1UgY/pub?w=700&h=467)
+![@MAN](https://docs.google.com/drawings/d/1KoDL3hfFnlEtXEZLdghW_nsKx-WfJa2qb5HrbQM1UgY/pub?w=700&h=467)
 
-## @man is your profile page, where you can create an Avatar Identity with address @yourname. It contains your full bio, references, and activity log.
+## @MAN is your profile page, where you can create an Avatar Identity with address @yourname. It contains your full bio, references, and activity log.
 
 In addition, you'll find 3 essential features designed to guide you through your personal Life Journey:
 
