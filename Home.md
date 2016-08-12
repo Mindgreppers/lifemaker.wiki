@@ -1,6 +1,6 @@
 #LifeMaker
 
-1. [[MANIFESTO|Why LifeMaker?]]
+1. [[MANIFESTO|## Why LifeMaker?]]
 2. APP
   * How to Play - [LifeCycle](https://github.com/Mindgreppers/lifemaker/wiki/LifeCycle)
   * Profile Page - [@MAN](https://github.com/Mindgreppers/lifemaker/wiki/@MAN)
