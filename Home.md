@@ -4,7 +4,7 @@
 2. APP
   * How to Play - [LifeCycle](https://github.com/Mindgreppers/lifemaker/wiki/LifeCycle)
   * Profile Page - [@MAN](https://github.com/Mindgreppers/lifemaker/wiki/@MAN)
-  * Home Page - [@RAM](https://github.com/Mindgreppers/lifemaker/wiki/%23RAM)
+  * Home Page - [#RAM](https://github.com/Mindgreppers/lifemaker/wiki/%23RAM)
   * Download - [PlayStore](https://play.google.com/store/apps/details?id=com.lifemaker)
 3. COMMUNITY
   * WE - [WorldEthos](https://github.com/Mindgreppers/lifemaker/wiki/WE)
