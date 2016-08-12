@@ -1,12 +1,12 @@
 #LifeMaker
 
 1. [MANIFESTO](https://github.com/Mindgreppers/lifemaker/wiki#lifemaker-is-a-different-social-network-designed-to-bring-meaningful-happiness-in-everyones-lives)
-2. APP
+2. The APP
   * How to Play - [LifeCycle](https://github.com/Mindgreppers/lifemaker/wiki/LifeCycle)
   * Profile Page - [@MAN](https://github.com/Mindgreppers/lifemaker/wiki/@MAN)
   * Home Page - [#RAM](https://github.com/Mindgreppers/lifemaker/wiki/%23RAM)
   * Download - [PlayStore](https://play.google.com/store/apps/details?id=com.lifemaker)
-3. COMMUNITY
+3. The COMMUNITY
   * WE - [WorldEthos](https://github.com/Mindgreppers/lifemaker/wiki/WE)
   * DoI - [Declaration of Intention](https://github.com/Mindgreppers/lifemaker/wiki/DoI)
 4. CORE TEAM
@@ -27,7 +27,11 @@ Let go of your facebook mask! Embrace a life-changing journey of self-discovery 
 
 ## Why LifeMaker?
 
-Human race, the most intellectual species in known universe, is riding a tiger. Going by the current trend, we may be on way out much sooner than one may imagine. No matter how 'developed' or 'peaceful' our nation may be, we still face sadness, disappointment, hatred, greed, _ignorance_ in different forms, in different aspects of our individual and collective life. We are far far away from reaching the Zenith of the possibilities and joy of being Human. There is so much yet to be discovered. Our existence can be so much more aware, nurturing, joyful and beautiful. We all know it and every **One** _feels_ it, in billions of different ways. **We want to make a beautiful world for ourselves and for our children, and our hearts know it's possible.** The LifeMaker project stems from these fundamental queries: 
+Human race, supposedly the most intelligent species on the planet, is facing a big dilemma. Going by the current trend, we may be on the way out much sooner than we expected. No matter how 'developed' or 'peaceful' our civilization claims to be, most of us have to face with impotence the daily abuse of human rights, the reckless exploitation of our natural environment and the slaughter of our community values on the altar of power and money. No surprise if sadness, disappointment, hatred, greed and ignorance are the main driving emotions of our individual and collective existence. **But enough of that! Our generation won't take up with this any longer.**
+
+We are yet far away from realizing the wonder and joy of being fully Human. There is so much yet to be discovered. Our existence can be so much more aware, nurturing, joyful and beautiful. We all know it and everyone can feel - at times, deep inside our hearts, as in a dream - a fearless child that wants to make a more beautiful world, and wants to start right now.
+
+Our journey starts from these fundamental queries: 
 
 **> Who am I? What is the meaning of this life? How can I become a better human being?**
 
@@ -35,13 +39,13 @@ People from all across the world are asking the same grand questions in differen
 
 How can we evolve, and grow out of our bad habits? How can our daily efforts align themselves with this purpose? How can cooperation and responsibility overcome ignorance, ego and division? How can we re-establish an unbroken link with Nature and with Life? As humans, We must again learn to invoke the energy of growing things and to recognize, as our ancestors did, that one can take from the Earth and the atmosphere only so much as one puts back into them!
 
-**> To connect and synchronize the efforts of the global tribe of free people, intentional communities and organizations that aim to lead humanity's transition to a better world,**
+**> To connect and synchronize the efforts of the global tribe of free individuals, communities and organizations that aim to lead humanity's transition to a better world,**
  
 this is the vision that drives the LifeMaker project. We all share the responsibility for a positive transformation of human society and its impact on planet earth and we are ready to take this giant leap forward. _Enlightenment is a collective effort!_
 
 The Core Team of devolopers currently lives and works in the Himalayas @ [Infinity space](hackerspaces.org/wiki/infinity). LifeMaker is our gift to the World and will always be a **completely free, open source and self-sustaining platform**, built and maintained by all of us to help us realize our common dream.
 
-If you share our vision and resonate with our intention, join us and help us take it further. You can be a developer, designer, hacktivist, artist, farmer and nomad, man and woman, young and old. Everyone can be part of this community as long as we are honest, open minded, compassionate and careful. LifeMaker will avoid the spotlights of the main stage and opt instead for an organic expansion by word of mouth in the first couple of years, in order to create a trusted, cohesive network of personal relationships both in the virtual and in the real world.
+**If you share our vision and resonate with our intention, join us and help us take it further.** You can be a developer, designer, hacktivist, artist, teacher, farmer, philosopher, of any age and background. Everyone is welcome in this community as long as we are honest, open minded, compassionate and careful. We want LifeMaker to give everyone a profound experience of personal and collective regeneration. For this reason, in the early stages, LifeMaker will avoid the spotlights of the main stage and opt instead for an organic expansion by **word of mouth**, in order to create a trusted, cohesive network of personal relationships both in the virtual and in the real world.
 
 
 ### How can I join?
