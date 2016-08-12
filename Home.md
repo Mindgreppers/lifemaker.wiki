@@ -41,7 +41,7 @@ this is the vision that drives the LifeMaker project. We all share the responsib
 
 The Core Team of devolopers currently lives and works in the Himalayas @ [Infinity space](hackerspaces.org/wiki/infinity). LifeMaker is our gift to the World and will always be a **completely free, open source and self-sustaining platform**, built and maintained by all of us to help us realize our common dream.
 
-If you share our vision and resonate with our intention, join us and help us take it further. You can be a developer, designer, hacktivist, artist, farmer and nomad, man and woman, young and old. Everyone can be part of this network as long as we are honest, open minded, compassionate and careful. LifeMaker will avoid the spotlights of the main stage and opt instead for an organic expansion by word of mouth in the first couple of years, in order to create a trusted, cohesive network of personal relationships both in the virtual and in the real world.
+If you share our vision and resonate with our intention, join us and help us take it further. You can be a developer, designer, hacktivist, artist, farmer and nomad, man and woman, young and old. Everyone can be part of this community as long as we are honest, open minded, compassionate and careful. LifeMaker will avoid the spotlights of the main stage and opt instead for an organic expansion by word of mouth in the first couple of years, in order to create a trusted, cohesive network of personal relationships both in the virtual and in the real world.
 
 
 ### How can I join?
