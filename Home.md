@@ -37,7 +37,7 @@ How can we evolve, and grow out of our bad habits? How can our daily efforts ali
 
 **> To connect and synchronize the efforts of the global tribe of free people, intentional communities and organizations that aim to lead humanity's transition to a better world,**
  
-this is the vision that drives the LifeMaker project. We all share the responsibility for a positive transformation of human society and its impact on planet earth and we are ready to take this giant leap forward. Only if we shine together, we may enlighten the universal way for collective evolution!
+this is the vision that drives the LifeMaker project. We all share the responsibility for a positive transformation of human society and its impact on planet earth and we are ready to take this giant leap forward. _Enlightenment is a collective effort!_
 
 The Core Team of devolopers currently lives and works in the Himalayas @ [Infinity space](hackerspaces.org/wiki/infinity). LifeMaker is our gift to the World and will always be a **completely free, open source and self-sustaining platform**, built and maintained by all of us to help us realize our common dream.
 
