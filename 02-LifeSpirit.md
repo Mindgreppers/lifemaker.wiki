@@ -1,4 +1,4 @@
-01.1 LifeSpirit
+02 LifeSpirit
 
 Right from the Sign Up process and throughout your player experience, you’ll be guided by the game’s AI: LifeSpirit.
 
