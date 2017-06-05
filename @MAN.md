@@ -1,0 +1,1 @@
+The Single Player mode (@MAN, read atman) is an offline tutorial focused on self-development and fulfillment of personal life goals.
